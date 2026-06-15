@@ -1,0 +1,33 @@
+.container {
+  margin-top: 100px;
+
+  margin-left: 40vw;
+  margin-right: 50px;
+  border-color: aqua;
+  background-color: azure;
+  border-radius: 5%;
+  text-align: center;
+  padding: 5px;
+  height: 250px;
+  width: 300px;
+}
+
+.count {
+  text-align: center;
+  color: blue;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 30px;
+}
+
+.button {
+  background-color: blue;
+  color: aliceblue;
+  border-radius: 5px;
+  text-align: center;
+  padding: 5px;
+  margin-left: 5px;
+
+  border-width: 0px;
+  height: 40px;
+  width: 100px;
+}
